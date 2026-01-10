@@ -1,0 +1,25 @@
+# Core Scientific & Vision Libraries
+numpy
+opencv-python
+pandas
+tqdm
+scikit-learn
+matplotlib
+seaborn
+
+# PyTorch (Required before Detectron2)
+torch
+torchvision
+
+# Facebook Detectron2
+# Installs directly from source to match your CUDA/Torch version
+git+https://github.com/facebookresearch/detectron2.git
+
+# Web Scraping & Browser Automation
+requests
+selenium
+undetected-chromedriver
+
+# GUI & Networking (Smart Billboard)
+pygame
+pyzmq
